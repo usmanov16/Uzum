@@ -1,0 +1,15 @@
+import React from 'react'
+import {request} from ".//"
+function Home() {
+    const getData = async ()=> {
+        try {
+            const response = await fetch("https://dummyjson.com/products")
+            const data = await response.json()
+        }
+    }
+  return (
+    <div>Home</div>
+  )
+}
+
+export default Home

@@ -1,0 +1,21 @@
+import React from 'react'
+import { createBrowserRouter } from 'react-router-dom'
+import { Home } from './pages'
+import Mainlayout from './layouts/Mainlayout'
+
+function App() {
+  const router = createBrowserRouter({
+    {
+      path: "/",
+      element: <Mainlayout/>,
+      children: [
+        {}
+      ]
+    },
+  })
+  return (
+    <div>App</div>
+  )
+}
+
+export default App

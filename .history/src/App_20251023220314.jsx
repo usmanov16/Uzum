@@ -1,0 +1,29 @@
+import React from "react";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { Home, Product } from "./pages";
+import Mainlayout from "./layouts/Mainlayout";
+
+import {loader as homeLoader} from "./pages/Home/Home"
+function App() {
+  const router = createBrowserRouter([
+    {
+      path: "/",
+      element: <Mainlayout />,
+      children: [
+        {
+          index: true,
+          element: <Home />,
+          
+        },
+        {
+          path: "/product",
+          element: <Product />,
+        },
+      ],
+    },
+  ]);
+
+  return <RouterProvider router={router} />;
+}
+
+export default App;

@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply min-h-screen
+  }
+  #root {
+    @apply 
+  }
+}
